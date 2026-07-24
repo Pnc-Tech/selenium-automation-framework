@@ -45,8 +45,6 @@ This framework demonstrates industry-standard automation practices including reu
 
 ---
 
-# 🏗 Framework Architecture
-
 ![Framework Architecture](images/framework_architecture.png)
 
 This framework follows the Page Object Model (POM) architecture.
