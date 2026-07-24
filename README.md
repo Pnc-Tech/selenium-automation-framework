@@ -1,33 +1,84 @@
 # Selenium Automation Framework
 
-A professional Selenium automation framework built with Python, Pytest, and the Page Object Model.
+> Professional Selenium Automation Framework built using Python, Pytest and the Page Object Model (POM).
+
+---
 
 ## Features
 
-- Page Object Model (POM)
 - Selenium WebDriver
+- Python
 - Pytest
-- HTML Reports
-- Logging
-- Automatic Screenshots on Failure
+- Page Object Model (POM)
+- Driver Factory
+- JSON Configuration
+- External Test Data
 - Retry Mechanism
-- External Configuration (JSON)
-- Reusable Utilities
+- Logging
+- Screenshot on Failure
+- HTML Reports
+- Modular Project Structure
+
+---
+
+## Tech Stack
+
+- Python 3
+- Selenium
+- Pytest
+- JSON
+- Git
+- GitHub
+
+---
 
 ## Project Structure
 
-- config/
-- pages/
-- tests/
-- utilities/
-- reports/
-- screenshots/
+```
+QA_Automation_Framework/
+│
+├── config/
+├── pages/
+├── testdata/
+├── tests/
+├── utilities/
+│
+├── conftest.py
+├── pytest.ini
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-## Installation
+---
+
+## Framework Design
+
+This framework follows the Page Object Model (POM).
+
+Every page contains:
+
+- Locators
+- Business Methods
+- Validation Methods
+
+Utilities are separated for:
+
+- Driver Management
+- Logging
+- Retry
+- Screenshots
+- Waiting Utilities
+
+---
+
+## How to Install
 
 ```bash
 pip install -r requirements.txt
 ```
+
+---
 
 ## Run Tests
 
@@ -35,10 +86,29 @@ pip install -r requirements.txt
 pytest
 ```
 
+---
+
 ## Generate HTML Report
 
-Reports are generated automatically in the `reports/` folder.
+```bash
+pytest --html=reports/report.html
+```
+
+---
+
+## Future Improvements
+
+- Parallel Execution
+- Cross Browser Testing
+- Jenkins CI/CD Integration
+- Docker Support
+- Allure Reporting
+- Data Driven Testing
+
+---
 
 ## Author
 
-Pushpendu Chakraborty (Pñç)
+**Pnc-Tech**
+
+Python | Selenium | QA Automation
