@@ -47,26 +47,9 @@ This framework demonstrates industry-standard automation practices including reu
 
 # 🏗 Framework Architecture
 
-```
-Test Cases
-      │
-      ▼
-Page Objects
-      │
-      ▼
-Base Page
-      │
-      ▼
-Utilities
-      │
-      ▼
-Selenium WebDriver
-      │
-      ▼
-Browser
-```
+![Framework Architecture](images/framework_architecture.png)
 
----
+This framework follows the Page Object Model (POM) architecture.
 
 # 📂 Project Structure
 
