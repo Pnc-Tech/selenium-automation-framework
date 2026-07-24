@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+reports/
+logs/
+screenshots/
+
+.venv/
+venv/
+
+.idea/
+.vscode/
+
+.pytest_cache/

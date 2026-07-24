@@ -1,0 +1,15 @@
+{
+    "valid_user": {
+        "email": "your_email@example.com",
+        "password": "your_password"
+    },
+
+    "invalid_user": {
+        "email": "wrong@example.com",
+        "password": "wrongpassword"
+    },
+
+    "search_product": "Blue Top",
+
+    "order_comment": "Order placed through Selenium Automation Framework."
+}

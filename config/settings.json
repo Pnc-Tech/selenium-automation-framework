@@ -1,0 +1,20 @@
+{
+    "application": {
+        "base_url": "https://automationexercise.com/",
+        "browser": "chrome",
+        "headless": false,
+        "maximize": true,
+        "implicit_wait": 5,
+        "explicit_wait": 20
+    },
+
+    "credentials": {
+        "email": "",
+        "password": ""
+    },
+
+    "test_data": {
+        "search_product": "Blue Top",
+        "comment": "Order placed using Selenium Automation Framework."
+    }
+}
